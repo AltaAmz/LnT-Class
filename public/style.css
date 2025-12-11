@@ -1,0 +1,47 @@
+h3 {
+    background-color: brown;
+}
+
+img {
+    margin-bottom: 30px;
+}
+
+form {
+    border-style: solid;
+    display: flex;
+    flex-direction: column;
+}
+
+table, tr, td, th{
+    border-style: solid;
+    border-collapse: collapse;
+
+}
+
+table{
+    margin-bottom: 30px;
+}
+
+.h1-merah {
+    color: red;
+}
+
+.h2-biru{
+    color: blue;
+}
+
+#h1-id{
+    color: brown;
+}
+
+p:hover{
+    background-color: blue;
+}
+
+.div-1 p:first-child{
+    background-color: yellow;
+}
+
+.div-2 p:last-child{
+    background-color: darkblue;
+}
